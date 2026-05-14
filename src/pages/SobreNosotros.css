@@ -1,0 +1,377 @@
+/* Reset específico para la sección */
+.sobre-wrapper {
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  background: #ffffff;
+  color: #111827;
+  line-height: 1.5;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Marca de agua de fondo */
+.marca-fondo {
+  position: fixed;
+  bottom: 15px;
+  right: 15px;
+  font-size: 70px;
+  font-weight: 800;
+  color: rgba(0, 0, 0, 0.02);
+  pointer-events: none;
+  z-index: 0;
+  font-family: monospace;
+  white-space: nowrap;
+}
+
+/* Insignia compartida */
+.sobre-insignia {
+  display: inline-block;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #7c3aed;
+  background: #f3e8ff;
+  padding: 4px 12px;
+  border-radius: 30px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.texto-destacado {
+  background: linear-gradient(120deg, #7c3aed, #a855f7);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Encabezado principal */
+.sobre-encabezado {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 80px 24px 50px;
+  text-align: center;
+}
+
+.sobre-titulo-grande h1 {
+  font-size: 3.2rem;
+  font-weight: 800;
+  margin: 16px 0 20px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #111827;
+}
+
+.sobre-descripcion {
+  font-size: 1.2rem;
+  color: #4b5563;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Misión y Visión */
+.mision-vision-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 24px;
+}
+
+.tarjeta-mision,
+.tarjeta-vision {
+  background: #fefeff;
+  border-radius: 28px;
+  padding: 36px 28px;
+  transition: all 0.2s ease;
+  border: 1px solid #f0edff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+}
+
+.tarjeta-mision:hover,
+.tarjeta-vision:hover {
+  border-color: #e0d5ff;
+  transform: translateY(-4px);
+}
+
+.emote-grande {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.tarjeta-mision h3,
+.tarjeta-vision h3 {
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.tarjeta-mision p,
+.tarjeta-vision p {
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+/* Sección valores */
+.seccion-valores {
+  background: #fafaff;
+  padding: 70px 24px;
+  margin: 40px 0;
+}
+
+.valores-titulo {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.valores-titulo h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.valores-cuadricula {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 32px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.valor-item {
+  background: white;
+  padding: 28px 20px;
+  border-radius: 24px;
+  text-align: center;
+  transition: all 0.2s;
+  border: 1px solid #f0f0ff;
+}
+
+.valor-item:hover {
+  box-shadow: 0 12px 24px -12px rgba(0, 0, 0, 0.08);
+  border-color: #ddd6fe;
+}
+
+.valor-icono {
+  font-size: 44px;
+  margin-bottom: 20px;
+}
+
+.valor-item h4 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #1f2937;
+}
+
+.valor-item p {
+  color: #6b7280;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Equipo */
+.seccion-equipo {
+  padding: 70px 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.equipo-titulo {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.equipo-titulo h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 8px 0 12px;
+  color: #111827;
+}
+
+.equipo-titulo p {
+  color: #6b7280;
+  font-size: 1rem;
+}
+
+.equipo-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.perfil-card {
+  background: white;
+  border-radius: 28px;
+  padding: 32px 20px;
+  text-align: center;
+  transition: 0.2s;
+  border: 1px solid #f3f0ff;
+}
+
+.perfil-card:hover {
+  border-color: #c7d2fe;
+  transform: translateY(-6px);
+}
+
+.perfil-avatar {
+  font-size: 70px;
+  margin-bottom: 16px;
+}
+
+.perfil-card h4 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #111827;
+}
+
+.perfil-rol {
+  display: inline-block;
+  background: #f3e8ff;
+  color: #6b21a5;
+  font-size: 0.75rem;
+  padding: 4px 12px;
+  border-radius: 50px;
+  margin: 12px 0;
+  font-weight: 600;
+}
+
+.perfil-bio {
+  font-size: 0.9rem;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+/* Panel de datos */
+.panel-datos {
+  background: linear-gradient(120deg, #f5f3ff 0%, #ede9fe 100%);
+  border-radius: 48px;
+  margin: 40px 24px;
+  padding: 48px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.dato-item {
+  text-align: center;
+  flex: 1;
+  min-width: 100px;
+}
+
+.dato-numero {
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: #5b21b6;
+  margin-bottom: 6px;
+  letter-spacing: -0.02em;
+}
+
+.dato-etiqueta {
+  font-size: 0.85rem;
+  color: #4b5563;
+  font-weight: 500;
+}
+
+.separador-datos {
+  width: 1px;
+  height: 50px;
+  background: #cdc9e6;
+}
+
+/* Cita final */
+.cita-final {
+  max-width: 800px;
+  margin: 70px auto 90px;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.cita-texto {
+  position: relative;
+  background: #ffffff;
+  padding: 40px 32px;
+  border-radius: 40px;
+  border: 1px solid #f0eaff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.02);
+}
+
+.cita-comillas {
+  font-size: 70px;
+  font-family: serif;
+  color: #c4b5fd;
+  position: absolute;
+  top: 10px;
+  left: 25px;
+  opacity: 0.5;
+}
+
+.cita-texto p {
+  font-size: 1.5rem;
+  font-weight: 450;
+  color: #1f2937;
+  line-height: 1.4;
+  margin: 16px 0;
+  font-style: italic;
+}
+
+.cita-autor {
+  display: block;
+  margin-top: 16px;
+  font-weight: 600;
+  color: #7c3aed;
+  letter-spacing: 0.3px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sobre-titulo-grande h1 {
+    font-size: 2.2rem;
+  }
+  
+  .mision-vision-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .panel-datos {
+    flex-direction: column;
+    gap: 25px;
+  }
+  
+  .separador-datos {
+    width: 60px;
+    height: 1px;
+    background: #cdc9e6;
+  }
+  
+  .cita-texto p {
+    font-size: 1.2rem;
+  }
+  
+  .valores-titulo h2 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .sobre-encabezado {
+    padding: 50px 20px 30px;
+  }
+  
+  .tarjeta-mision h3,
+  .tarjeta-vision h3 {
+    font-size: 1.5rem;
+  }
+  
+  .dato-numero {
+    font-size: 2rem;
+  }
+}

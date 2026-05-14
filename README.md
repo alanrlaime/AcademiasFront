@@ -35,3 +35,16 @@ src/
 ├── routes/           # Configuración de React Router y Middlewares
 ├── store/            # Estado global (Zustand o Redux Toolkit)
 └── utils/            # Funciones puras, validaciones, formateadores de moneda (BOB)
+
+
+Titulos:
+
+Prop	    Tipo	    Default	Opciones
+titulo	    string	    required	-
+subtitulo	string	    null	-
+alineacion	string	    'center'	'center', 'left', 'right'
+tamanio	    string	    'large'	'small', 'medium', 'large'
+efecto	    string	    'gradient'	'gradient', 'underline', 'glitch', 'shadow', 'neon', 'typewriter'
+icono	    string/node	null	cualquier emoji o icono
+badge	    string	    null	texto del badge
+className	string	    ''	clases adicionales

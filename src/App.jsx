@@ -1,75 +1,30 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-import { AuthProvider, useAuth } from './contexts/AuthContext';
-import Login from './components/Login';
-import Dashboard from './components/Dashboard';
-import Navbar from './components/Navbar';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import './App.css';
-
-// Componente para rutas protegidas
-const ProtectedRoute = ({ children }) => {
-  const { isAuthenticated, loading } = useAuth();
-  
-  if (loading) {
-    return <div className="loading-container">Cargando...</div>;
-  }
-  
-  if (!isAuthenticated) {
-    return <Navigate to="/" replace />;
-  }
-  
-  return children;
-};
-
-// Componente para rutas públicas (redirige si está autenticado)
-const PublicRoute = ({ children }) => {
-  const { isAuthenticated, loading } = useAuth();
-  
-  if (loading) {
-    return <div className="loading-container">Cargando...</div>;
-  }
-  
-  if (isAuthenticated) {
-    return <Navigate to="/home" replace />;
-  }
-  
-  return children;
-};
-
-function AppContent() {
-  const { isAuthenticated, signOut } = useAuth();
-
-  return (
-    <div className="app">
-      <Navbar isAuthenticated={isAuthenticated} onLogout={signOut} />
-      <Routes>
-        <Route 
-          path="/" 
-          element={
-            <PublicRoute>
-              <Login />
-            </PublicRoute>
-          } 
-        />
-        <Route
-          path="/home"
-          element={
-            <ProtectedRoute>
-              <Dashboard />
-            </ProtectedRoute>
-          }
-        />
-      </Routes>
-    </div>
-  );
-}
+import Navbar from './Components/layout/Navbar';
+import Footer from './Components/layout/Footer';
+import Inicio from './pages/Inicio';
+import Informacion from './pages/Informacion';
+import Tienda from './pages/Tienda';
+import MisCursos from './pages/MisCursos';
+import SobreNosotros from './pages/SobreNosotros';
 
 function App() {
   return (
     <Router>
-      <AuthProvider>
-        <AppContent />
-      </AuthProvider>
+      <div className="app-wrapper">
+        <Navbar />
+        <main className="main-content">
+          <Routes>
+            <Route path="/" element={<Inicio />} />
+            <Route path="/informacion" element={<Informacion />} />
+            <Route path="/tienda" element={<Tienda />} />
+            <Route path="/clases" element={<MisCursos />} />
+            <Route path="/nosotros" element={<SobreNosotros />} />
+          </Routes>
+        </main>
+        <Footer />
+      </div>
     </Router>
   );
 }

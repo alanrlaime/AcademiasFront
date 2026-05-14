@@ -1,6 +1,6 @@
 // src/contexts/AuthContext.jsx
 import React, { createContext, useState, useContext, useEffect } from 'react';
-import { supabase } from './supabaseClient';  // ← Mismo directorio, ./ no ../
+import { supabase } from './supabaseClient'; 
 
 const AuthContext = createContext({});
 
